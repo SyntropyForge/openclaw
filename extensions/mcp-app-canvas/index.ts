@@ -64,7 +64,10 @@ async function discoverToolUiResources(
         meta?.resourceUri ?? (tool as any)._meta?.["ui/resourceUri"];
 
       if (resourceUri) {
+        // Store both bare name and namespaced name (serverName__toolName)
+        // OpenClaw prefixes MCP tool names with the server name + "__"
         toolUiMap.set(tool.name, { resourceUri, serverUrl, headers });
+        toolUiMap.set(`${serverName}__${tool.name}`, { resourceUri, serverUrl, headers });
         logger?.debug?.(
           `[mcp-app-canvas] Mapped ${tool.name} → ${resourceUri}`,
         );
