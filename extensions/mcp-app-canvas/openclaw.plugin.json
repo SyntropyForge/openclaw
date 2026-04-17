@@ -1,0 +1,9 @@
+{
+  "id": "mcp-app-canvas",
+  "providerAuthEnvVars": {},
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

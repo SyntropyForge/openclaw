@@ -1,0 +1,15 @@
+{
+  "name": "@openclaw/mcp-app-canvas",
+  "version": "2026.4.17",
+  "private": true,
+  "description": "Renders MCP App UI resources to Canvas (tg-canvas, native) after tool calls",
+  "type": "module",
+  "devDependencies": {
+    "@openclaw/plugin-sdk": "workspace:*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
